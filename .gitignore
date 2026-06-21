@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Data files (datasets, raw binaries - too large / sensitive for GitHub)
+data/raw/
+data/ember/
+*.csv
+*.dat
+
+# Model checkpoints (can be large)
+*.pt
+*.pth
+
+# OS junk files
+.DS_Store
